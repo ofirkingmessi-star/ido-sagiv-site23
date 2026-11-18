@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>עידו סגיב | אימון מנטלי וביטחון עצמי</title>
+<meta name="description" content="הפכתי מילד מאוד ביישן למרצה מול מאות אנשים. סדנה, קהילה וליווי אישי לנערים וצעירים.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#06080c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="עידו סגיב | אימון מנטלי וביטחון עצמי">
+<meta property="og:description" content="הפכתי מילד מאוד ביישן למרצה מול מאות אנשים.">
+<meta property="og:image" content="https://ofirkingmessi-star.github.io/ido-sagiv-site23/og.jpg">
+<meta property="og:url" content="https://ofirkingmessi-star.github.io/ido-sagiv-site23/">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+/* ===== צבעים (לשנות כאן). אתר רציני כהה (מסמך 17), מבטא ענבר מהשקיעה ===== */
+:root{--bg:#07090e;--bg2:#0c111a;--card:#111827;--line:rgba(255,255,255,.13);--txt:#eef3f9;--mute:#a9b6c8;--acc:#1d5fd6;--acc2:#5fd0f5;--acc-rgb:154,85,18;--r:18px;
+ --serif:"Frank Ruhl Libre",Georgia,serif;--sans:Heebo,system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+html,body{margin:0;background:var(--bg);color:var(--txt);font-family:var(--sans);font-size:18px;overflow-x:clip}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:6px}
+h1,h2,h3{margin:0;line-height:1.1;font-family:var(--serif)}p{margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.sec{padding:88px 0}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:700;letter-spacing:.08em;color:var(--mute);margin:0 0 14px}
+.kicker::before{content:"";width:22px;height:2px;background:var(--acc2)}
+.h2{font-size:clamp(34px,7.6vw,58px);font-weight:900;letter-spacing:-.01em}
+.h2 em{font-style:normal;color:var(--acc2)}
+.lead{font-size:19px;line-height:1.7;color:var(--mute);max-width:34em;margin-top:18px}
+.btn{min-height:54px;padding:0 24px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:17px;text-decoration:none;color:#fff;border:0;cursor:pointer;font-family:inherit;transition:transform .2s}
+.btn.p{background:var(--acc);box-shadow:0 10px 26px rgba(var(--acc-rgb),.28)}
+.btn.p:hover{transform:translateY(-2px)}
+.btn.s{background:color-mix(in srgb,var(--bg) 55%,transparent);border:1px solid var(--line);color:var(--txt)}
+.btn svg{width:20px;height:20px;fill:currentColor;flex:none}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease;transition-delay:calc(var(--i,0)*.1s)}
+.js .rv.vis{opacity:1;transform:none}
+@media(min-width:1000px){.sec{padding:120px 0}}
+
+/* ===== פס עליון, תפריט, וואטסאפ צף (מסמך 17) ===== */
+.top{position:fixed;inset:0 0 auto 0;z-index:40;display:flex;align-items:center;justify-content:space-between;padding:10px 16px;transition:background .3s,color .3s;color:#f0f4f9}
+.top.solid{background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);color:var(--txt)}
+.top .brand{opacity:0}
+.top .brand.word{font-family:var(--serif);font-weight:900;font-size:24px;letter-spacing:-.01em;line-height:1}
+.top.docked .brand,.top.solid .brand{opacity:1}
+.top .side{display:flex;gap:8px;align-items:center}
+.top .app{font-size:15px;font-weight:700;text-decoration:none;padding:10px 8px;opacity:.9}
+.menuBtn{width:46px;height:46px;border-radius:12px;background:transparent;border:1px solid currentColor;display:grid;place-items:center;cursor:pointer;color:inherit;opacity:.85}
+.top.solid .menuBtn{border-color:var(--line);background:var(--card)}
+.menuBtn i{display:block;width:20px;height:2px;background:currentColor;position:relative}
+.menuBtn i::before,.menuBtn i::after{content:"";position:absolute;right:0;width:20px;height:2px;background:currentColor}
+.menuBtn i::before{top:-6px}.menuBtn i::after{top:6px;width:13px}
+.menu{position:fixed;inset:0;z-index:60;background:var(--bg);display:flex;flex-direction:column;justify-content:center;padding:24px;gap:6px;visibility:hidden;opacity:0;transition:opacity .25s,visibility .25s}
+.menu.open{visibility:visible;opacity:1}
+.menu a{font:900 34px var(--serif);text-decoration:none;padding:10px 0;border-bottom:1px solid var(--line)}
+.menu a span{color:var(--acc2);font:700 15px var(--sans);margin-left:14px}
+.menu .x{position:absolute;top:12px;left:16px;width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:none;color:var(--txt);font-size:24px;cursor:pointer}
+.wa{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:45;width:58px;height:58px;border-radius:50%;background:#1faa53;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.wa svg{width:30px;height:30px;fill:#fff}
+
+/* ===== פתיחה (עגינה, מסמך 7 דרך מסמך 17) ===== */
+#top{position:relative;height:210svh}
+.hero{--bg:#06080c;--txt:#f0f4f9;--mute:#c9d3df;--line:rgba(255,255,255,.28);--acc2:#5fd0f5;
+ --ly:42vh;position:sticky;top:0;height:100svh;min-height:560px;overflow:hidden;padding:70px 16px 28px;background:var(--bg);color:var(--txt)}
+.hero .bgimg{position:absolute;inset:-4%;background:center 40%/cover no-repeat;filter:grayscale(.35) brightness(.4);transform:scale(calc(1.08 - var(--p,0)*.08))}
+@media(max-width:700px){.hero .bgimg{background-position:62% 40%}}
+.hero .bgimg::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 20%,var(--bg) 88%),linear-gradient(180deg,transparent 65%,var(--bg))}
+.hero .logo{position:absolute;left:50%;top:var(--ly);z-index:5;
+ transform:translate(calc(-50% + var(--dx,0px)*var(--k,0)),calc(-50% + (var(--dy,0px) + 50vh - var(--ly))*var(--k,0))) scale(calc(1 - (1 - var(--ds,.2))*var(--k,0)));will-change:transform}
+.hero .logo.word{white-space:nowrap;font-family:var(--serif);font-weight:900;font-size:clamp(64px,19vw,150px);letter-spacing:-.01em;line-height:1}
+.hero.docked .logo{opacity:0}
+.hero .sweep{position:absolute;left:0;right:0;top:calc(var(--ly) + min(13vw,95px));height:1px;z-index:5;background:linear-gradient(90deg,transparent,var(--acc2) 50%,transparent);transform:scaleX(var(--sw,.2));opacity:calc(1 - var(--k,0))}
+.hero .copy{position:absolute;left:16px;right:16px;top:56%;transform:translateY(calc(-50% + (1 - var(--co,0))*24px));opacity:var(--co,0);z-index:5;text-align:center;pointer-events:none}
+.hero .copy.live{pointer-events:auto}
+.hero h1{font-weight:900;font-size:clamp(38px,9.6vw,80px);line-height:1.05;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.hero h1 em{font-style:normal;color:var(--acc2);display:block}
+.hero .sub{margin:18px auto 0;font-size:18px;line-height:1.6;max-width:30em}
+.hero .sub span{white-space:nowrap}
+.hero .ctas{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.hint{position:absolute;bottom:22px;left:0;right:0;z-index:5;font-size:14px;color:var(--mute);display:flex;align-items:center;justify-content:center;gap:8px;opacity:calc(1 - var(--k,0)*2)}
+.hint i{width:18px;height:28px;border:2px solid var(--mute);border-radius:10px;position:relative}
+.hint i::after{content:"";position:absolute;top:5px;left:50%;width:4px;height:6px;margin-left:-2px;border-radius:2px;background:var(--acc2);animation:wheel 1.8s infinite}
+@keyframes wheel{60%{transform:translateY(8px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.hint i::after{animation:none}}
+html:not(.js) .hero .copy{opacity:1;transform:translateY(-50%);pointer-events:auto}
+html:not(.js) .hero .logo,html:not(.js) .hint{display:none}
+html:not(.js) .top .brand{opacity:1}
+html:not(.js) #top{height:100svh}
+
+/* ===== הסיפור: הריל הראשי במסך מלא (מסמך 11, בפריסה של מסך מלא) =====
+   --vw = רוחב הסרטון: לא רחב מהמסך, ולא גבוה מהמסך פחות הפס העליון (70px) */
+.sbtn{white-space:nowrap;display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:99px;border:0;cursor:pointer;font:800 17px Heebo,sans-serif;color:#fff;background:var(--acc);box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.sbtn svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sbtn .w{display:none}.sbtn.on .w{display:inline}.sbtn.on .x{display:none}
+.sbtn small{font:500 13px Heebo,sans-serif;opacity:.85}
+.sbtn.on{background:rgba(8,8,10,.7);box-shadow:0 0 0 1px rgba(255,255,255,.2);backdrop-filter:blur(8px)}
+video{display:block}
+.st{--vw:min(100vw,calc((100svh - 70px)*9/16));position:relative;height:100svh;min-height:560px;overflow:hidden;background:#000}
+.st .bl{position:absolute;inset:-8%;filter:blur(30px) brightness(.5) saturate(1.15);background:center/cover}
+.st .blv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.st .vb{position:absolute;left:50%;top:calc(50% + 35px);transform:translate(-50%,-50%);width:var(--vw);aspect-ratio:9/16;background:#000 center/cover;box-shadow:0 30px 90px rgba(0,0,0,.6)}
+.st .vb video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.st .chap{position:absolute;top:50%;right:12px;transform:translateY(-50%);z-index:2;display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:14px;background:rgba(8,8,10,.8);box-shadow:0 0 0 1px rgba(255,255,255,.1);backdrop-filter:blur(8px);max-width:44%}
+.st .chap small{font:700 12px Heebo,sans-serif;color:var(--acc2)}
+.st .chap b{font:900 clamp(19px,5vw,24px) var(--serif);color:#fff;line-height:1.1}
+.st .chap.pop{animation:chPop .55s cubic-bezier(.2,.9,.3,1.25)}
+@keyframes chPop{0%{opacity:0;transform:translateY(-50%) translateX(12px)}100%{opacity:1;transform:translateY(-50%)}}
+.st .sbtn{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);z-index:2}
+.st .vnote{position:absolute;bottom:4px;left:50%;transform:translateX(-50%);z-index:2;margin:0;padding:2px 10px;border-radius:99px;background:rgba(8,8,10,.78);white-space:nowrap;font-size:12px;color:#c9d3df}
+.st .side{display:none}
+@media(min-width:900px){
+ .st .chap{top:22%;right:-1px;transform:translate(100%,-50%);border-radius:0 14px 14px 0;max-width:none;padding:16px 20px}
+ @keyframes chPop{0%{opacity:0;transform:translate(100%,-50%) translateX(-14px)}100%{opacity:1;transform:translate(100%,-50%)}}
+ .st .side{display:block;position:absolute;top:calc(50% + 35px);transform:translateY(-50%);right:calc(50% + var(--vw)/2 + 56px);left:5vw;max-width:440px;margin-right:auto;text-align:right}
+ .st .side .h2{font-size:clamp(34px,3.6vw,52px)}
+ .st .side p.lead{font-size:18px}
+ .st .vnote{bottom:12px}
+}
+html:not(.js) .st .sbtn{display:none}
+@media (prefers-reduced-motion:reduce){.st .chap.pop{animation:none}}
+
+/* ===== שתי דרכים: הסדנה והליווי האישי, חצי-חצי =====
+   בטלפון: שתי לשוניות למעלה, וכל אחת מציגה צד אחד. במחשב: שני הצדדים זה לצד זה, בגובה שווה */
+.two .lq{margin-top:18px;max-width:640px;font-size:18px;line-height:1.7;color:var(--mute)}
+.two .tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:28px;padding:6px;border-radius:18px;background:var(--card);box-shadow:0 0 0 1px var(--line)}
+.two .tab{all:unset;box-sizing:border-box;cursor:pointer;text-align:center;padding:12px 8px;border-radius:13px;color:var(--mute);transition:background .25s,color .25s}
+.two .tab b{display:block;font:900 21px var(--serif)}
+.two .tab small{display:block;font:700 13px var(--sans);margin-top:2px}
+.two .tab[aria-selected="true"]{background:var(--acc);color:#fff}
+.two .tab:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
+.two .ways{display:grid;gap:16px;margin-top:14px}
+.two .way{border-radius:24px;overflow:hidden;background:linear-gradient(180deg,#121a26,#0b1019);box-shadow:0 0 0 1px var(--line);display:flex;flex-direction:column}
+.two .way[hidden]{display:none}
+.two .way.on{animation:wyIn .45s ease-out}
+@keyframes wyIn{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:none}}
+.two .way .ph{aspect-ratio:16/10;background:center/cover;position:relative}
+.two .way .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,#121a26)}
+.two .way .bd{padding:4px 20px 24px;display:flex;flex-direction:column;gap:18px;flex:1}
+.two .way .lb{font:700 14px var(--sans);color:var(--acc2);letter-spacing:.06em}
+.two .way h3{font-size:clamp(32px,7.4vw,44px);font-weight:900;margin-top:2px}
+.two .way .one{font:700 clamp(19px,4.6vw,22px)/1.5 var(--serif)}
+.two .facts{display:grid;gap:0;margin:0;border-radius:16px;background:rgba(255,255,255,.035);box-shadow:inset 0 0 0 1px var(--line)}
+.two .facts div{display:grid;grid-template-columns:96px 1fr;gap:10px;padding:12px 14px;border-top:1px solid var(--line)}
+.two .facts div:first-child{border-top:0}
+.two .facts dt{font-size:14px;font-weight:700;color:var(--mute)}
+.two .facts dd{margin:0;font-size:16px;font-weight:700;line-height:1.45}
+.two .in{font-size:16px;line-height:1.65;color:#d3dce8}
+.two .in b{color:var(--txt)}
+.two .proof{margin:0;padding:14px 16px;border-radius:16px;background:rgba(95,208,245,.08);box-shadow:inset 0 0 0 1px rgba(95,208,245,.28)}
+.two .proof p{font:700 18px/1.5 var(--serif)}
+.two .proof cite{display:block;margin-top:6px;font-style:normal;font-size:14px;color:var(--mute)}
+.two .way .btn{margin-top:auto;align-self:stretch}
+/* המודל מהמפגש הראשון: בוחרים פרשנות, והרגש, הפעולה והתוצאה מתחלפים */
+.two .mdl{border-radius:18px;background:#0a0e15;box-shadow:inset 0 0 0 1px var(--line);padding:16px}
+.two .mdl .mh{font:700 13px var(--sans);color:var(--acc2);letter-spacing:.06em}
+.two .mdl .sit{margin-top:10px;display:grid;gap:2px}
+.two .mdl small{font:700 13px var(--sans);color:var(--mute)}
+.two .mdl .sit b{font:700 18px/1.45 var(--serif)}
+.two .mdl .ask{margin-top:12px;font-size:15px;font-weight:700;color:var(--mute)}
+.two .mdl .pick{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.two .mdl .pick button{all:unset;box-sizing:border-box;cursor:pointer;text-align:center;padding:12px 8px;border-radius:12px;font:700 16px/1.35 var(--serif);color:var(--txt);background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px var(--line);transition:background .25s,box-shadow .25s}
+.two .mdl .pick button[aria-pressed="true"]{background:rgba(var(--acc-rgb),.5);box-shadow:inset 0 0 0 1.5px var(--acc2)}
+.two .mdl .pick button:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
+.two .mdl .chain{margin:12px 0 0;display:grid;gap:6px}
+.two .mdl .chain div{display:grid;grid-template-columns:64px 1fr;gap:10px;align-items:center;padding:9px 12px;border-radius:10px;background:rgba(255,255,255,.03)}
+.two .mdl .chain dt{font-size:13px;font-weight:700;color:var(--mute)}
+.two .mdl .chain dd{margin:0;font-size:16px;font-weight:700;transition:opacity .25s,transform .25s}
+.two .mdl .chain dd.sw{opacity:0;transform:translateY(4px)}
+.two .mdl .chain div:last-child dd{color:var(--acc2)}
+.two .mdl .mq{margin-top:14px;font:700 16px/1.6 var(--serif)}
+.two .mdl .mq cite{display:block;margin-top:4px;font:400 13px var(--sans);font-style:normal;color:var(--mute)}
+.two .mdl .ex{margin-top:8px;font-size:12px;color:var(--mute)}
+.two .mdl[hidden]{display:none}
+@media(min-width:900px){.two .mdl{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:40px;padding:26px 30px}
+ .two .mdl>.mh,.two .mdl>.sit,.two .mdl>.ask,.two .mdl>.pick{grid-column:1}.two .mdl>.chain,.two .mdl>.mq,.two .mdl>.ex{grid-column:2}
+ .two .mdl>.chain{grid-row:1/span 3;margin-top:0;align-self:start}.two .mdl>.mq{grid-row:4/span 2;margin-top:0}.two .mdl>.ex{grid-row:6}}
+@media(min-width:900px){.two .tabs{display:none}.two .ways{grid-template-columns:1fr 1fr;gap:20px;margin-top:34px}.two .way .bd{padding:6px 28px 30px}}
+html:not(.js) .two .tabs{display:none}
+@media (prefers-reduced-motion:reduce){.two *{animation:none!important;transition:none!important}}
+
+/* ===== מה אומרים: צ'אט שמתמלא בגלילה. כל בועה נכנסת כשהיא מגיעה למסך, אחרי "מקליד" קצר ===== */
+.say{margin:26px 0 0;padding:4px 18px 4px 0;border-right:3px solid var(--acc2);max-width:760px}
+.say p{font:700 clamp(21px,4.8vw,27px)/1.45 var(--serif)}
+.say cite{display:block;margin-top:10px;font-style:normal;font-size:15px;color:var(--mute)}
+.cht{margin-top:30px;max-width:560px;border-radius:24px;overflow:hidden;background:#090d14;box-shadow:0 0 0 1px var(--line),0 24px 60px rgba(0,0,0,.45)}
+.chh{display:grid;gap:2px;padding:14px 18px;background:#111823;border-bottom:1px solid var(--line)}
+.chh b{font-size:17px}.chh span{font-size:13px;color:var(--mute)}
+.chb{display:grid;gap:6px;padding:18px 14px 22px;background:radial-gradient(circle at 80% 0%,rgba(95,208,245,.06),transparent 55%)}
+.chb .bb{justify-self:start;max-width:86%;background:#1a2230;border-radius:4px 16px 16px 16px;padding:8px 12px 6px;transition:opacity .45s ease,transform .45s ease}
+.chb .bb:not(.f){border-radius:16px;margin-top:-2px}
+.chb .bb.f{margin-top:10px}
+.chb .who{display:block;font-size:13px;font-weight:700;color:#5fb7e6;filter:blur(3.5px);user-select:none}
+.chb .bb p{font-size:17px;line-height:1.5}
+.chb .bb .t{display:block;text-align:left;font-size:11px;color:#a9b6c8;margin-top:2px}
+.js .chb .bb:not(.in){opacity:0;transform:translateY(12px)}
+.chb .typ{justify-self:start;display:flex;gap:4px;padding:10px 12px;border-radius:14px;background:#1a2230}
+.chb .typ i{width:7px;height:7px;border-radius:50%;background:#a9b6c8;animation:ty 1.2s infinite}
+@keyframes ty{50%{opacity:.3;transform:translateY(-3px)}}
+.chb .typ i:nth-child(2){animation-delay:.2s}.chb .typ i:nth-child(3){animation-delay:.4s}
+@media(min-width:900px){.say2 .wrap.g2{display:grid;grid-template-columns:1fr 1.1fr;grid-template-rows:auto auto 1fr;column-gap:56px;align-items:start}.say2 .g2>.kicker,.say2 .g2>.h2,.say2 .g2>.say{grid-column:1}.say2 .g2>.kicker{justify-self:start}.say2 .g2>.cht{grid-column:2;grid-row:1/span 3;margin-top:0}}
+@media (prefers-reduced-motion:reduce){.chb *{transition:none!important;animation:none!important}}
+
+/* ===== רגע ה"וואו": מביישן לבמה. הפנים מתכווצות ונוחתות על עידו באולם ===== */
+.wow{position:relative}
+.wow.on{height:260svh}
+.wst{position:relative;min-height:100svh;display:grid;align-content:center;justify-items:center;gap:20px;padding:84px 16px 36px}
+.wfr::before{content:"";position:absolute;inset:0;background:#06080c}
+.wow.on .wst{position:sticky;top:0;height:100svh}
+.wfr{position:relative;width:min(100%,1000px,calc((100svh - 300px)*802/538));aspect-ratio:802/538;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line),0 30px 80px rgba(0,0,0,.5)}
+.wfr .hall{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 30%;opacity:var(--ho,1);transform:scale(calc(1.12 - .12*var(--wp,1)));transform-origin:93% 24%}
+.wfr .dim{position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.55));pointer-events:none}
+.wfr .face{position:absolute;left:0;top:0;width:100px;height:100px;object-fit:cover;object-position:center 35%;border-radius:50%;box-shadow:0 0 0 3px var(--acc2),0 0 26px rgba(95,208,245,.55);will-change:transform}
+.wcap{display:grid;width:min(100%,760px);text-align:center}
+.wcap .w{grid-area:1/1;font:900 clamp(30px,7.4vw,54px)/1.1 var(--serif)}
+.wcap .w em{font-style:normal;color:var(--acc2)}
+.wcap .w1{opacity:var(--o1,0)}.wcap .w2{opacity:var(--o2,1)}
+.wnote{font-size:14px;color:var(--mute)}
+.wfr .ring{position:absolute;left:0;top:0;width:100px;height:100px;border-radius:50%;box-shadow:0 0 0 2px var(--acc2),0 0 18px rgba(95,208,245,.6);opacity:0;pointer-events:none}
+html:not(.js) .wfr .face,html:not(.js) .wfr .ring{display:none}
+html:not(.js) .wcap .w{grid-area:auto;opacity:1}
+
+/* ===== מי זה עידו (מסמך 17) ===== */
+.about{display:grid;gap:30px;align-items:center}
+.about .pic{border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:var(--bg2) center 20%/cover;box-shadow:0 0 0 1px var(--line)}
+.about .lead{color:var(--txt)}
+.about .stat{margin:14px 0 0;font-size:17px;line-height:1.6;color:var(--mute)}
+.about .stat b{color:var(--acc2);font-weight:800}
+.about blockquote{margin:26px 0 0;padding:4px 18px 4px 0;border-right:3px solid var(--acc2)}
+.about blockquote p{font:700 clamp(21px,4.8vw,27px)/1.45 var(--serif)}
+.about blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:15px;color:var(--mute)}
+@media(min-width:900px){.about{grid-template-columns:.9fr 1.1fr;gap:64px}}
+
+/* ===== השלב הבא (מסמך 16, בגרסה של מסמך 17) ===== */
+.steps3{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px;counter-reset:s}
+.steps3 li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start;font-size:17px;line-height:1.5;color:var(--mute)}
+.steps3 li::before{content:counter(s);width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font:700 16px var(--sans);color:#fff;background:var(--acc)}
+.steps3 b{display:block;color:var(--txt);font-size:18px}
+.fsec{background:radial-gradient(ellipse 80% 55% at 50% 100%,rgba(var(--acc-rgb),.25),transparent 70%)}
+.fb{margin-top:30px}
+.f1 .cw{--line:#263245;--mute:#b3bfcf;max-width:560px;border-radius:24px;overflow:hidden;background:#0b1019;color:#eef3f9;box-shadow:0 0 0 1px #263245,0 16px 36px rgba(0,0,0,.4)}
+.fc{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 16px;border-radius:99px;cursor:pointer;font-size:16px;font-weight:700;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px var(--line);transition:background .2s,box-shadow .2s}
+.fc .ic{font:700 14px var(--sans);color:var(--acc2)}
+.fc:hover{background:rgba(255,255,255,.1)}
+.fc[aria-pressed="true"]{background:rgba(var(--acc-rgb),.45);box-shadow:inset 0 0 0 1.5px var(--acc2)}
+.fc:focus-visible,.cpy:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
+.fb .row{display:flex;flex-wrap:wrap;gap:8px}
+.fsend{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px}
+.cpy{all:unset;cursor:pointer;font-size:15px;font-weight:700;color:var(--acc2);padding:10px 6px;text-decoration:underline;text-underline-offset:4px}
+.cpy[hidden]{display:none}
+.cpok{width:100%;font-size:14px;color:var(--mute);min-height:1em}
+.fsure{margin-top:26px;font-size:16px;color:var(--mute)}
+.fmore{margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
+.fml{font-size:17px;color:var(--mute);margin-bottom:12px}
+.fbig{display:grid;gap:10px}
+.fx2{display:flex;align-items:center;gap:14px;min-height:78px;padding:14px 18px;border-radius:18px;text-decoration:none;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);transition:box-shadow .2s}
+.fx2:hover{box-shadow:inset 0 0 0 1.5px var(--acc2)}
+.fx2:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
+.fx2 .fi{width:46px;height:46px;flex:none;border-radius:14px;display:grid;place-items:center;background:rgba(95,208,245,.12)}
+.fx2 svg{width:26px;height:26px;fill:none;stroke:var(--acc2);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.fx2 .dt{fill:var(--acc2);stroke:none}
+.fx2 b{display:block;font-size:19px;font-weight:900}.fx2 small{display:block;font-size:15px;color:var(--mute);margin-top:2px;text-align:right}
+.fx2 i{margin-inline-start:auto;font-style:normal;font-size:20px;color:var(--acc2)}
+@media(min-width:600px){.fbig{grid-template-columns:1fr 1fr}}
+.f1 .chd{display:flex;align-items:center;gap:10px;padding:12px 16px;background:#111823;border-bottom:1px solid var(--line)}
+.f1 .chd img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+.f1 .chd b{display:block;font-size:17px}.f1 .chd span{font-size:13px;color:var(--mute)}
+.f1 .cbody{padding:22px 16px 10px;min-height:126px;display:flex;align-items:flex-end}
+.f1 .bub{margin-inline-start:auto;max-width:90%;background:#123e7a;border-radius:16px 16px 4px 16px;padding:10px 14px 8px}
+.f1 .bub .msg{font-size:17px;line-height:1.55;color:#fff}
+.f1 .bub .tm{display:block;text-align:left;font-size:11px;color:#cfeefb;margin-top:2px}
+.f1 .bub.typing .msg::after{content:"";display:inline-block;width:2px;height:1em;background:#fff;margin-inline-start:2px;vertical-align:-2px;animation:fblink .7s steps(1) infinite}
+@keyframes fblink{50%{opacity:0}}
+.f1 .cqr{padding:6px 16px 4px}
+.f1 .ql{font-size:14px;font-weight:700;color:var(--mute);margin:12px 0 8px}
+.f1 .fsend{padding:4px 16px 18px;margin-top:10px}
+@media(min-width:900px){.wrap.g2{display:grid;grid-template-columns:1fr 1.15fr;grid-template-rows:auto auto auto 1fr;column-gap:56px;align-items:start}.g2>.kicker,.g2>.h2,.g2>.lead,.g2>.steps3{grid-column:1}.g2>.kicker{justify-self:start}.g2>.fb{grid-column:2;grid-row:1/span 4;margin-top:0}}
+@media (prefers-reduced-motion:reduce){.fb *{animation:none!important;transition:none!important}}
+footer{border-top:1px solid var(--line);padding:26px 16px 104px;text-align:center;color:var(--mute);font-size:15px;line-height:1.7}
+</style>
+</head>
+<body>
+<header class="top" id="topbar">
+ <div class="brand word">עידו סגיב</div>
+ <div class="side">
+  <a class="app" href="#s5">יוצרים קשר</a>
+  <button class="menuBtn" id="menuBtn" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="menu"><i></i></button>
+ </div>
+</header>
+<nav class="menu" id="menu" aria-label="תפריט">
+ <button class="x" id="menuX" aria-label="סגירת תפריט">×</button>
+ <a href="#s1"><span>01</span>הסיפור</a><a href="#s3"><span>02</span>סדנה וליווי</a><a href="#s4"><span>03</span>מה אומרים</a><a href="#s6"><span>04</span>מי זה עידו</a><a href="#s5"><span>05</span>יוצרים קשר</a>
+</nav>
+<a class="wa" href="https://wa.me/972534639946?text=%D7%94%D7%99%D7%99%20%D7%A2%D7%99%D7%93%D7%95%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%94%D7%A1%D7%93%D7%A0%D7%94%20%D7%95%D7%A2%D7%9C%20%D7%94%D7%9C%D7%99%D7%95%D7%95%D7%99%20%D7%94%D7%90%D7%99%D7%A9%D7%99." target="_blank" rel="noopener" aria-label="שליחת הודעה לעידו בוואטסאפ">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>
+</a>
+
+<main>
+<div id="top">
+<section class="hero" id="hero" aria-label="עידו סגיב, אימון מנטלי">
+ <div class="bgimg" role="img" aria-label="צללית של עידו יושב על סלע מול השקיעה" style="background-image:url({{ASSET:a_180fb489.webp}})"></div>
+ <div class="sweep" aria-hidden="true"></div>
+ <div class="logo word" aria-hidden="true">עידו סגיב</div>
+ <div class="copy" id="heroCopy">
+  <h1>אימון מנטלי.<em>ביטחון עצמי אמיתי.</em></h1>
+  <p class="sub"><span>לנערים וצעירים</span> · <span>סדנה וליווי אישי</span> · <span>קהילה חינמית</span></p>
+  <div class="ctas">
+   <a class="btn p" href="https://wa.me/972534639946?text=%D7%94%D7%99%D7%99%20%D7%A2%D7%99%D7%93%D7%95%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%94%D7%A1%D7%93%D7%A0%D7%94%20%D7%95%D7%A2%D7%9C%20%D7%94%D7%9C%D7%99%D7%95%D7%95%D7%99%20%D7%94%D7%90%D7%99%D7%A9%D7%99." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>הודעה בוואטסאפ</a>
+   <a class="btn s" href="https://chat.whatsapp.com/Juz3IQLNgaN9VhVuhLDuX3" target="_blank" rel="noopener">לקהילה החינמית</a>
+  </div>
+ </div>
+ <div class="hint" aria-hidden="true"><i></i>גללו למטה</div>
+</section>
+</div>
+
+<!-- הסיפור: הריל הראשי במסך מלא, עם קול (מסמך 11) -->
+<section class="st" id="s1" aria-labelledby="s1-t">
+ <div class="bl" aria-hidden="true" style="background-image:url({{ASSET:a_6eccb932.webp}})"><video class="blv" id="svb" muted playsinline loop preload="auto" tabindex="-1"></video></div>
+ <div class="side"><p class="kicker">הסיפור</p><h2 class="h2" id="s1-t">הילד שלך ישאל אותך.<br><em>מה תענה לו?</em></h2><p class="lead">איך עידו הפסיק לתת לאחרים להחליט בשבילו.</p></div>
+ <div class="vb" style="background-image:url({{ASSET:a_6eccb932.webp}})">
+  <video id="sv" muted playsinline loop preload="auto" poster="{{ASSET:a_6eccb932.webp}}" aria-label="עידו מספר איך הפך מילד ביישן למרצה מול קהל, עם כתוביות"></video>
+  <div class="chap" id="eChap" aria-live="polite"><small id="eNum">פרק 1 מתוך 6</small><b id="eTitle">השאלה</b></div>
+  <button class="sbtn" data-snd aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path class="w" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/><path class="x" d="m16 9 5 6m0-6-5 6"/></svg><span>הפעל סאונד</span><small dir="ltr">0:40</small></button>
+ </div>
+ <p class="vnote">מתוך הריל של עידו</p>
+</section>
+
+<!-- שתי דרכים: הסדנה והליווי האישי, חצי-חצי -->
+<section class="sec two" id="s3" aria-labelledby="s3-t"><div class="wrap">
+ <p class="kicker rv">איך עובדים עם עידו</p>
+ <h2 class="h2 rv" id="s3-t">בקבוצה קטנה.<br><em>או אחד על אחד.</em></h2>
+ <p class="lq rv">הסדנה היא בשביל מי שרוצה לעבור תהליך עם עידו, כשליווי אישי עוד גדול עליו.</p>
+ <div class="tabs" role="tablist" aria-label="סדנה או ליווי אישי"><button type="button" class="tab" role="tab" id="t-ws" aria-controls="w-ws" aria-selected="true"><b>הסדנה</b><small>בקבוצה של 10</small></button><button type="button" class="tab" role="tab" id="t-co" aria-controls="w-co" aria-selected="false"><b>ליווי אישי</b><small>אחד על אחד</small></button></div>
+ <div class="ways">
+  <article class="way" id="w-ws" role="tabpanel" aria-labelledby="t-ws">
+   <div class="ph" role="img" aria-label="עידו מסביר ליד הלוח באחד המפגשים של הסדנה" style="background-image:url({{ASSET:a_a013c4a3.webp}});background-position:30% 40%"></div>
+   <div class="bd">
+    <div><span class="lb">בקבוצה</span><h3>לחיות בעוצמה</h3></div>
+    <p class="one">4 מפגשים פרונטליים. „כל מפגש בנוי על הקודם.”</p>
+    <dl class="facts"><div><dt>למי</dt><dd>נערים וצעירים, גילאי 14 עד 21</dd></div><div><dt>כמה</dt><dd>עד 10 משתתפים. המחזור הראשון התמלא.</dd></div><div><dt>איפה</dt><dd>מרכז תל אביב, ליד עזריאלי</dd></div><div><dt>כמה זמן</dt><dd>כשעתיים כל מפגש</dd></div></dl>
+    
+    <blockquote class="proof"><p>„תודה לכולם על המפגש היום 🙏 אני שמח שהגעתי ושהכרתי כל אחד מכם וזה היה שווה הכל.”</p><cite>משתתף, בקבוצה של המחזור הראשון</cite></blockquote>
+    <a class="btn p" href="https://wa.me/972534639946?text=%D7%94%D7%99%D7%99%20%D7%A2%D7%99%D7%93%D7%95%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%94%D7%A1%D7%93%D7%A0%D7%94%20%D7%94%D7%91%D7%90%D7%94." target="_blank" rel="noopener">לשריין מקום בסדנה הבאה</a>
+   </div>
+  </article>
+  <article class="way" id="w-co" role="tabpanel" aria-labelledby="t-co">
+   <div class="ph" role="img" aria-label="עידו סגיב מחייך" style="background-image:url({{ASSET:a_0b964b6d.webp}});background-position:center 30%"></div>
+   <div class="bd">
+    <div><span class="lb">אחד על אחד</span><h3>ליווי אישי</h3></div>
+    <p class="one">„תהליך 1/1 של אימון מנטלי ובניית ביטחון עצמי.”</p>
+    <dl class="facts"><div><dt>למי</dt><dd>נערים וצעירים</dd></div><div><dt>עם מי</dt><dd>עידו, ורק אתה</dd></div><div><dt>מתחילים</dt><dd>בשיחה לבדיקת התאמה</dd></div><div><dt>מחיר</dt><dd>בשיחה</dd></div></dl>
+    <p class="in"><b>על מה עובדים:</b> הפחד לגשת, הקיפאון באמצע שיחה, והמחשבה על מה יחשבו.</p>
+    <blockquote class="proof"><p>„עכשיו סיימתי שיחה עם מלווה שלי, הוא מספר לי את השינוי המדהים שעזרתי לו לעשות.”</p><cite>עידו, בריל מאוגוסט</cite></blockquote>
+    <a class="btn p" href="https://wa.me/972534639946?text=%D7%94%D7%99%D7%99%20%D7%A2%D7%99%D7%93%D7%95%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%99%D7%97%D7%AA%20%D7%94%D7%AA%D7%90%D7%9E%D7%94%20%D7%9C%D7%9C%D7%99%D7%95%D7%95%D7%99%20%D7%94%D7%90%D7%99%D7%A9%D7%99." target="_blank" rel="noopener">לשיחת התאמה לליווי</a>
+   </div>
+  </article>
+  <div class="mdl" id="mdl" data-for="w-ws">
+     <p class="mh">מהסדנה: המודל מהמפגש הראשון</p>
+     <div class="sit"><small>סיטואציה</small><b>ניגשת לדבר עם מישהו חדש, והוא ענה בקצרה.</b></div>
+     <p class="ask">מה המחשבה הראשונה שעולה לך?</p>
+     <div class="pick" role="group" aria-label="בחרו פרשנות"><button type="button" data-i="0" aria-pressed="true">„הוא לא רוצה לדבר איתי”</button><button type="button" data-i="1" aria-pressed="false">„אולי הוא פשוט עסוק”</button></div>
+     <dl class="chain" aria-live="polite">
+      <div><dt>רגש</dt><dd data-v="מבוכה|רוגע">מבוכה</dd></div>
+      <div><dt>פעולה</dt><dd data-v="מתרחק ושותק|שואל עוד שאלה">מתרחק ושותק</dd></div>
+      <div><dt>תוצאה</dt><dd data-v="עוד פעם שלא ניגשת|שיחה שממשיכה">עוד פעם שלא ניגשת</dd></div>
+     </dl>
+     <p class="mq">„אנחנו לא תמיד יכולים לשלוט במחשבה האוטומטית הראשונה שעולה לנו. אבל אנחנו יכולים לעצור, לזהות את הפרשנות שמאחוריה, לבחון אותה ולהטיל בה ספק.”<cite>עידו, על המפגש הראשון</cite></p>
+     <p class="ex">הדוגמה להמחשה. המודל של עידו.</p>
+    </div>
+ </div>
+</div></section>
+
+<!-- מה אומרים: ההודעות האמיתיות, כצ'אט שמתמלא בגלילה -->
+<section class="sec say2" id="s4" aria-labelledby="s4-t" style="padding-top:0"><div class="wrap g2">
+ <p class="kicker rv">מה אומרים</p>
+ <h2 class="h2 rv" id="s4-t">אחרי המפגשים.<br><em>במילים שלהם.</em></h2>
+ <blockquote class="say rv"><p>„לפני שבוע הבחור פה מאחוריי היה מתעלף אם הוא היה מעז לגשת ולדבר למישהו. היום הוא פותח שיחות עם מלא אנשים.”</p><cite>עידו, באחד האירועים שלו</cite></blockquote>
+ <div class="cht">
+  <div class="chh"><b>הודעות שעידו קיבל</b><span>מתוך הסטורי שלו. השמות הוסתרו.</span></div>
+  <div class="chb">
+<div class="bb f"><span class="who">שם הוסתר</span><p>מטורףףף!! שנים הייתי בכלא המנטלי הזה שנתתי לאנשים אחרים להגדיר אותי ועכשיו אני מבין שיש לי את הזכות הבחירה לעשות מה שאני רוצה כי אני מרגיש את זה</p></div>
+<div class="bb f"><span class="who">שם הוסתר</span><p>שגיב היקר תודה רבה על המפגש היום היה פשוט נהדר קיבלתי כל כך הרבה ערך כבר מהמפגש הראשון 👑👊</p><span class="t" dir="ltr">16:49</span></div>
+<div class="bb f"><span class="who">שם הוסתר</span><p>אני כבר עכשיו מרגיש כאילו הורדתי משקולות</p><span class="t" dir="ltr">18:48</span></div>
+<div class="bb f"><span class="who">שם הוסתר</span><p>אני מסתער כמו מכונה</p><span class="t" dir="ltr">18:50</span></div>
+<div class="bb f"><span class="who">שם הוסתר</span><p>שמע אתה לא מבין איזה יום היה לי היום</p><span class="t" dir="ltr">23:26</span></div>
+<div class="bb"><p>הייתה לי נפילה רצינית והצלחתי להתעלות על זה</p><span class="t" dir="ltr">23:27</span></div>
+<div class="bb"><p>מלא זמן לא קרה לי דבר כזה</p><span class="t" dir="ltr">23:27</span></div>
+<div class="bb f"><span class="who">שם הוסתר</span><p>אבל שתדע שהמיינדסט שלי השתנה מאז לטובה אחי</p><span class="t" dir="ltr">23:20</span></div>
+<div class="bb f"><span class="who">שם הוסתר</span><p>תשמע סגיב</p><span class="t" dir="ltr">16:29</span></div>
+<div class="bb"><p>רציתי ממש להודות לך על זה שהכנסת אותי לכל העולם הזה אני רואה שיפור ממש משמעותי…</p><span class="t" dir="ltr">16:30</span></div>
+  </div>
+ </div>
+</div></section>
+
+<!-- רגע ה"וואו": מביישן לבמה -->
+<section class="wow" id="s6" aria-labelledby="s6-t">
+ <div class="wst">
+  <p class="kicker" id="s6-t">מביישן לבמה</p>
+  <div class="wfr" id="wfr">
+   <img class="hall" src="{{ASSET:a_64c3fff3.webp}}" alt="עידו מרצה על במה מול אולם מלא בני נוער">
+   <div class="dim" aria-hidden="true"></div>
+   <img class="face" id="wface" src="{{ASSET:a_0b964b6d.webp}}" alt="עידו סגיב מחייך">
+   <span class="ring" id="wring" aria-hidden="true"></span>
+  </div>
+  <div class="wcap"><p class="w w1">„הפכתי מילד <em>מאוד ביישן</em>”</p><p class="w w2">„למרצה <em>מול מאות אנשים</em>.”</p></div>
+  <p class="wnote">מהביו של עידו באינסטגרם</p>
+ </div>
+</section>
+
+<!-- מי זה עידו -->
+<section class="sec" id="s7" aria-labelledby="s7-t" style="background:var(--bg2)"><div class="wrap about">
+ <div class="pic rv" role="img" aria-label="עידו מרצה מול קבוצה בכיתה" style="background-image:url({{ASSET:a_d6e61537.webp}})"></div>
+ <div>
+  <p class="kicker rv">מי זה עידו</p>
+  <h2 class="h2 rv" id="s7-t">עידו סגיב.<br><em>מאמן מנטלי.</em></h2>
+  <p class="lead rv">המאמן המנטלי הצעיר ביותר בישראל. עוזר לנערים וצעירים לבנות ביטחון עצמי, בסדנה ובליווי אישי.</p>
+  <p class="stat rv"><b>עשרות הרצאות</b> מול מאות אנשים, באודיטוריום ובכיתות.</p>
+  <blockquote class="rv"><p>„אם הייתי מקשיב לנורמות, לא הייתם רואים אותי.”</p><cite>עידו, מתוך ריל</cite></blockquote>
+ </div>
+</div></section>
+
+<!-- השלב הבא: ההודעה נכתבת לבד (מסמך 16) -->
+<section class="sec fsec" id="s5" aria-labelledby="s5-t"><div class="wrap g2">
+ <p class="kicker rv">השלב הבא</p>
+ <h2 class="h2 rv" id="s5-t">ההודעה הראשונה.<br><em>כבר כתובה.</em></h2>
+ <p class="lead rv">בחרו איפה אתם היום ומה היעד, וההודעה לעידו נכתבת לבד.</p>
+ <ol class="steps3 rv">
+  <li><span><b>שולחים הודעה</b>על הסדנה או על הליווי האישי.</span></li>
+  <li><span><b>שיחה לבדיקת התאמה</b>עם עידו.</span></li>
+  <li><span><b>סדנה או ליווי אישי</b>בקבוצה של 10, או אחד על אחד.</span></li>
+ </ol>
+ <div class="fb f1 rv" data-fb>
+  <div class="cw">
+   <div class="chd"><img src="{{ASSET:a_3b64ff5c.webp}}" alt=""><div><b>עידו סגיב</b><span>וואטסאפ</span></div></div>
+   <div class="cbody"><div class="bub"><p class="msg" aria-live="polite">היי עידו, ראיתי את האתר ואשמח לשמוע על הסדנה ועל הליווי האישי.</p><span class="tm" aria-hidden="true">✓✓</span></div></div>
+   <div class="cqr">
+    <p class="ql">איפה אתם היום?</p><div class="row" role="group" aria-label="איפה אתם היום"><button type="button" class="fc" data-q="s" data-v="0" data-t="אני מפחד לגשת ולפתוח שיחות עם אנשים חדשים" aria-pressed="false"><span class="ic" aria-hidden="true">?</span>מפחד לגשת</button><button type="button" class="fc" data-q="s" data-v="1" data-t="כשאני כן פותח שיחה, אני קופא" aria-pressed="false"><span class="ic" aria-hidden="true">…</span>קופא באמצע שיחה</button><button type="button" class="fc" data-q="s" data-v="2" data-t="אני כל הזמן חושב מה יחשבו או יגידו עליי" aria-pressed="false"><span class="ic" aria-hidden="true">!</span>חושב מה יחשבו</button></div>
+    <p class="ql">מה היעד?</p><div class="row" role="group" aria-label="מה היעד"><button type="button" class="fc" data-q="g" data-v="0" data-t="לפתוח שיחות עם אנשים חדשים בביטחון" aria-pressed="false"><span class="ic" aria-hidden="true">●</span>לפתוח שיחות בביטחון</button><button type="button" class="fc" data-q="g" data-v="1" data-t="לדבר מול קהל" aria-pressed="false"><span class="ic" aria-hidden="true">●</span>לדבר מול קהל</button><button type="button" class="fc" data-q="g" data-v="2" data-t="להרגיש חופשי ממה שיחשבו עליי" aria-pressed="false"><span class="ic" aria-hidden="true">●</span>להרגיש חופשי</button></div>
+   </div>
+   <div class="fsend"><a class="btn p go" href="https://wa.me/972534639946" target="_blank" rel="noopener">שלחו את ההודעה לעידו</a>
+   <button type="button" class="cpy" hidden>העתקת ההודעה</button><p class="cpok" role="status" aria-live="polite"></p></div>
+  </div>
+  <p class="fsure">מחיר ומועד של המחזור הבא שואלים בהודעה.</p>
+  <div class="fmore"><p class="fml">עוד לא מוכנים? מתחילים מכאן, בחינם:</p>
+   <div class="fbig">
+    <a class="fx2" href="https://chat.whatsapp.com/Juz3IQLNgaN9VhVuhLDuX3" target="_blank" rel="noopener"><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9.5" r="2.4"/><path d="M3 19c.6-3.4 3-5.2 6-5.2s5.4 1.8 6 5.2M14.5 14.6c.8-.5 1.6-.7 2.5-.7 2.2 0 3.8 1.4 4.2 4"/></svg></span><span><b>הקהילה החינמית</b><small>אתגרים, טיפים והרצאות בוואטסאפ</small></span><i aria-hidden="true">←</i></a>
+    <a class="fx2" href="https://ig.me/m/ido__sagiv" target="_blank" rel="noopener"><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" class="dt"/></svg></span><span><b>אינסטגרם</b><small dir="ltr">@ido__sagiv</small></span><i aria-hidden="true">←</i></a>
+   </div>
+  </div>
+ </div>
+</div></section>
+</main>
+<footer>עידו סגיב · אימון מנטלי וביטחון עצמי<br>הסרטונים והתמונות מתוך האינסטגרם של עידו.</footer>
+
+<script id="vdata" type="application/octet-stream">{{VIDEO}}</script>
+<script>window.SVD={"dur":40.01,"ch":[["השאלה",0],["החלום",4.54],["הפחד",12.58],["השינוי",18.06],["הצעד הראשון",24.65],["ההחלטה",35.31]],
+"q":["„מה תעשה כשיום אחד הילד שלך יבוא אליך וישאל אותך מה באמת רצית לעשות עם <em>החיים שלך</em>?”",
+"„שאתה צעיר, שאתה בריא, שאתה <em>חולם בגדול</em>, ואתה מתכנן תכנונים, אבל אף פעם לא באמת פועל למענם.”",
+"„נטו מהסיבה שאתה מפחד ממה שאנשים <em>יחשבו עליך</em>.”",
+"„אז איך אני שיניתי את זה, כדי להפוך מילד ביישן, שבאמת בחיים לא הייתם מדמיינים שיעמוד על במות <em>מול מאות אנשים</em>?”",
+"„הראשון הוא להפריד בין תגובה של אחרים <em>לבין הערך שלך</em>.”",
+"„ואם הייתי נותן למה שהם יחשבו להגדיר אותי, <em>זה נגמר</em>.”"],"caps":[]};</script>
+<script>
+/* ===== סרטון הסיפור (מסמך 11): טעינה, סאונד, ניגון רק כשהוא על המסך ===== */
+(function(){
+ var v=document.getElementById('sv');if(!v)return;
+ var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var s=atob(document.getElementById('vdata').textContent.trim()),u=new Uint8Array(s.length);
+ for(var i=0;i<s.length;i++)u[i]=s.charCodeAt(i);
+ v.src=URL.createObjectURL(new Blob([u],{type:'video/mp4'}));
+ /* העותק המטושטש מאחורי הסרטון: אותו קובץ, בלי קול, מסונכרן לסרטון הראשי */
+ var vb=document.getElementById('svb');
+ if(vb&&!RM){vb.src=v.src;v.addEventListener('play',function(){vb.play().catch(function(){})});v.addEventListener('pause',function(){vb.pause()});
+  v.addEventListener('seeked',function(){vb.currentTime=v.currentTime});
+  setInterval(function(){if(!v.paused&&Math.abs(vb.currentTime-v.currentTime)>.25)vb.currentTime=v.currentTime},1000);}
+ else if(vb)vb.remove();
+ var D=window.SVD,SV=window.SV={v:v,RM:RM,heard:false,vis:false};
+ SV.chAt=function(t){var i=0;D.ch.forEach(function(c,n){if(t>=c[1]-.05)i=n});return i};
+ SV.capAt=function(t){for(var i=0;i<D.caps.length;i++){if(t>=D.caps[i][0]&&t<D.caps[i][1])return i}return -1};
+ SV.seek=function(t,play){v.currentTime=t;if(play!==false)v.play().catch(function(){})};
+ var btns=[].slice.call(document.querySelectorAll('[data-snd]'));
+ function paint(){btns.forEach(function(b){var on=!v.muted;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);b.querySelector('span').textContent=on?'השתק':'הפעל סאונד';})}
+ btns.forEach(function(b){b.addEventListener('click',function(){
+  if(v.muted){v.muted=false;if(!SV.heard){SV.heard=true;v.currentTime=0;}v.play().catch(function(){});}
+  else v.muted=true;paint();})});
+ v.addEventListener('volumechange',paint);
+ if('IntersectionObserver' in window){new IntersectionObserver(function(es){SV.vis=es[0].isIntersecting;
+   if(SV.vis){if(!RM||!v.muted)v.play().catch(function(){})}else v.pause();},{threshold:.35}).observe(v);}
+ SV.on=[];(function loop(){var t=v.currentTime||0;SV.on.forEach(function(f){f(t)});requestAnimationFrame(loop)})();
+ paint();
+})();
+/* ===== הסיפור: כשהפרק מתחלף, הכיתוב על הסרטון ובפאנל קופץ מחדש ===== */
+(function(){
+ var SV=window.SV,D=window.SVD;if(!SV)return;
+ var chap=document.getElementById('eChap'),num=document.getElementById('eNum'),ti=document.getElementById('eTitle'),cur=-1;
+ function pop(el){el.classList.remove('pop');void el.offsetWidth;el.classList.add('pop')}
+ SV.on.push(function(t){var i=SV.chAt(t);if(i===cur)return;cur=i;
+  num.textContent='פרק '+(i+1)+' מתוך '+D.ch.length;ti.textContent=D.ch[i][0];pop(chap);});
+})();
+
+/* ===== תפריט, פס עליון, עגינה, הופעה בגלילה (מסמך 17) ===== */
+(function(){
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var tb=document.getElementById('topbar'),topWrap=document.getElementById('top');
+var mb=document.getElementById('menuBtn'),mn=document.getElementById('menu'),mx=document.getElementById('menuX');
+function setMenu(o){mn.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);if(o)mx.focus();}
+mb.onclick=function(){setMenu(true)};mx.onclick=function(){setMenu(false)};
+mn.querySelectorAll('a').forEach(function(a){a.onclick=function(){setMenu(false)}});
+addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+function bar(){tb.classList.toggle('solid',scrollY>topWrap.offsetHeight-60);}
+addEventListener('scroll',bar,{passive:true});bar();
+(function(){
+ var sec=document.getElementById('hero'),logo=sec.querySelector('.logo'),copy=document.getElementById('heroCopy'),brand=tb.querySelector('.brand'),
+  START=0,DOCK=.62,COPY=.36,COPY_LEN=.385;
+ function geo(){var b=brand.getBoundingClientRect(),lw=logo.offsetWidth;
+  sec.style.setProperty('--dx',(b.left+b.width/2-innerWidth/2)+'px');
+  sec.style.setProperty('--dy',(b.top+b.height/2-innerHeight/2)+'px');
+  sec.style.setProperty('--ds',(b.width/lw).toFixed(4));}
+ function scroll(){var r=topWrap.getBoundingClientRect(),tot=r.height-innerHeight,p=RM?1:Math.max(0,Math.min(1,-r.top/tot));
+  var k=Math.max(0,Math.min(1,(p-START)/(DOCK-START))),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
+  sec.style.setProperty('--p',p.toFixed(3));sec.style.setProperty('--k',e.toFixed(4));sec.style.setProperty('--sw',Math.min(1,.2+p*3).toFixed(3));
+  var co=RM?1:Math.max(0,Math.min(1,(p-COPY)/COPY_LEN));sec.style.setProperty('--co',co);copy.classList.toggle('live',co>.5);
+  var d=k>=1;tb.classList.toggle('docked',d);sec.classList.toggle('docked',d);}
+ geo();addEventListener('resize',function(){geo();scroll();});
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){geo();scroll();});
+ addEventListener('scroll',scroll,{passive:true});scroll();
+})();
+(function(){
+ var els=document.querySelectorAll('.rv');
+ if(!('IntersectionObserver' in window)||RM){els.forEach(function(e){e.classList.add('vis')});return;}
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+ els.forEach(function(e){io.observe(e)});
+})();
+})();
+
+/* ===== שתי דרכים: לשוניות בטלפון ===== */
+(function(){
+ var T=[].slice.call(document.querySelectorAll('.two .tab')),W=[].slice.call(document.querySelectorAll('.two .way')),X=[].slice.call(document.querySelectorAll('.two [data-for]'));if(!T.length)return;
+ var mq=matchMedia('(max-width:899px)');
+ function show(id){T.forEach(function(t){t.setAttribute('aria-selected',t.getAttribute('aria-controls')===id)});
+  W.forEach(function(w){var on=w.id===id;w.hidden=mq.matches&&!on;w.classList.toggle('on',on&&mq.matches)})
+  X.forEach(function(x){x.hidden=mq.matches&&x.dataset.for!==id})}
+ T.forEach(function(t){t.addEventListener('click',function(){show(t.getAttribute('aria-controls'))})});
+ function sync(){var cur=T.filter(function(t){return t.getAttribute('aria-selected')==='true'})[0];show(cur.getAttribute('aria-controls'))}
+ if(mq.addEventListener)mq.addEventListener('change',sync);sync();
+})();
+
+/* ===== המודל מהמפגש הראשון: הפרשנות קובעת את הרגש, הפעולה והתוצאה ===== */
+(function(){
+ var m=document.getElementById('mdl');if(!m)return;var B=[].slice.call(m.querySelectorAll('.pick button')),V=[].slice.call(m.querySelectorAll('.chain dd'));
+ var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function set(i){B.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.i==i)});
+  V.forEach(function(d,n){var t=d.dataset.v.split('|')[i];if(RM){d.textContent=t;return}
+   setTimeout(function(){d.classList.add('sw');setTimeout(function(){d.textContent=t;d.classList.remove('sw')},220)},n*160)})}
+ B.forEach(function(b){b.addEventListener('click',function(){set(+b.dataset.i)})});
+})();
+
+/* ===== מה אומרים: כל בועה נכנסת כשהיא מגיעה למסך, אחרי "מקליד" קצר ===== */
+(function(){
+ var bs=[].slice.call(document.querySelectorAll('.chb .bb'));if(!bs.length)return;
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)){bs.forEach(function(b){b.classList.add('in')});return;}
+ var q=[],busy=false;
+ function next(){if(!q.length){busy=false;return}busy=true;var b=q.shift(),ty=document.createElement('div');ty.className='typ';ty.innerHTML='<i></i><i></i><i></i>';
+  b.parentNode.insertBefore(ty,b);setTimeout(function(){ty.remove();b.classList.add('in');setTimeout(next,140)},b.classList.contains('f')?520:260)}
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);q.push(e.target);if(!busy)next()}})},{rootMargin:'0px 0px -12% 0px'});
+ bs.forEach(function(b){io.observe(b)});
+})();
+
+/* ===== רגע ה"וואו": מביישן לבמה =====
+   בהתחלה הפנים של עידו ממלאות את המסגרת. בגלילה הן מתכווצות לעיגול ונוחתות על הראש של עידו על הבמה, והאולם מתגלה.
+   HX,HY = מיקום הראש בתמונת האולם (802x538). END = בכמה מהגלילה הנחיתה מסתיימת */
+(function(){
+ var sec=document.getElementById('s6'),fr=document.getElementById('wfr'),face=document.getElementById('wface'),ring=document.getElementById('wring'),hall=fr.querySelector('.hall');
+ var RM=matchMedia('(prefers-reduced-motion: reduce)').matches,HX=748/802,HY=128/538,IW=802,IH=538,PX=1,PY=.3,END=.62;
+ var cap=sec.querySelector('.wcap');
+ function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+ function draw(p){var W=fr.clientWidth,H=fr.clientHeight,s=Math.max(W/IW,H/IH),
+   tx=(W-IW*s)*PX+HX*IW*s,ty=(H-IH*s)*PY+HY*IH*s,               /* הראש של עידו בתמונה, אחרי object-fit:cover */
+   d0=Math.max(W,H)*1.04,d1=Math.max(40,46*s),                /* הפנים: מכסות הכול ← עיגול קטן על הראש */
+   k=ease(Math.min(1,p/END)),d=d0+(d1-d0)*k,x=(W/2)+(tx-W/2)*k,y=(H/2)+(ty-H/2)*k;
+  face.style.width=face.style.height='100px';
+  face.style.transform='translate('+(x-50)+'px,'+(y-50)+'px) scale('+(d/100).toFixed(4)+')';
+  /* אחרי הנחיתה: הפנים נעלמות, ונשארת טבעת סביב עידו על הבמה */
+  var fo=1-Math.max(0,Math.min(1,(p-END-.03)/.12));face.style.opacity=fo.toFixed(3);
+  ring.style.transform='translate('+(tx-50)+'px,'+(ty-50)+'px) scale('+(d1*1.35/100).toFixed(4)+')';ring.style.opacity=(1-fo).toFixed(3);
+  fr.style.setProperty('--ho',Math.min(1,k*1.4).toFixed(3));fr.style.setProperty('--wp',k.toFixed(3));
+  var o1=1-Math.max(0,Math.min(1,(p-.3)/.15)),o2=Math.max(0,Math.min(1,(p-.45)/.15));
+  cap.style.setProperty('--o1',o1.toFixed(2));cap.style.setProperty('--o2',o2.toFixed(2));}
+ if(RM){draw(1);return;}
+ sec.classList.add('on');
+ var tick=false;function u(){tick=false;var r=sec.getBoundingClientRect(),t=r.height-innerHeight;draw(Math.max(0,Math.min(1,-r.top/t)))}
+ addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(u)}},{passive:true});
+ addEventListener('resize',u);if(hall.complete)u();else hall.addEventListener('load',u);u();
+})();
+
+/* ===== השלב הבא (מסמך 16): ההודעה נכתבת לפי הבחירות ===== */
+(function(){
+ var WA_NUM='972534639946',WALINK='https://wa.me/972534639946',DEF='היי עידו, ראיתי את האתר ואשמח לשמוע על הסדנה ועל הליווי האישי.';
+ var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function text(s,g){if(!s&&!g)return DEF;var t='היי עידו, ראיתי את האתר.';if(s)t+=' '+s+'.';if(g)t+=' המטרה שלי: '+g+'.';return t+' אשמח לשמוע על הסדנה ועל הליווי האישי.'}
+ [].forEach.call(document.querySelectorAll('[data-fb]'),function(fb){
+  var st={s:'',g:''},msg=fb.querySelectorAll('.msg'),go=fb.querySelector('.go'),cpy=fb.querySelector('.cpy'),ok=fb.querySelector('.cpok'),bub=fb.querySelector('.bub'),typer=null;
+  if(!WA_NUM)cpy.hidden=false;
+  function write(t){
+   if(bub&&!RM){clearInterval(typer);var m=msg[0],i=0,cur=m.textContent,keep=0;while(keep<cur.length&&cur[keep]===t[keep])keep++;
+    bub.classList.add('typing');m.textContent=t.slice(0,keep);i=keep;
+    typer=setInterval(function(){i+=2;m.textContent=t.slice(0,i);if(i>=t.length){clearInterval(typer);bub.classList.remove('typing')}},16);}
+   else [].forEach.call(msg,function(m){m.textContent=t});
+   go.href=WA_NUM?'https://wa.me/'+WA_NUM+'?text='+encodeURIComponent(t):WALINK;
+   fb.classList.toggle('ready',!!(st.s&&st.g));}
+  function upd(){write(text(st.s,st.g))}
+  function pick(q,v){[].forEach.call(fb.querySelectorAll('.fc[data-q="'+q+'"]'),function(b){b.setAttribute('aria-pressed',b.dataset.v===v)});
+   var b=fb.querySelector('.fc[data-q="'+q+'"][data-v="'+v+'"]');st[q]=b?b.dataset.t:'';upd();}
+  [].forEach.call(fb.querySelectorAll('.fc'),function(b){b.addEventListener('click',function(){pick(b.dataset.q,b.dataset.v)})});
+  cpy.addEventListener('click',function(){var t=text(st.s,st.g);
+   (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){ok.textContent='ההודעה הועתקה. פותחים את הוואטסאפ ומדביקים.'},function(){ok.textContent=t})});
+  upd();
+ });
+})();
+</script>
+</body>
+</html>
