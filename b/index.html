@@ -41,6 +41,18 @@ h1 .g{font:700 .52em/1.05 KAR;color:#aab4c6;margin-top:8px}
 .bot{padding:0 24px 40px}
 a.btn{border-radius:10px;box-shadow:none}
 .lead{color:#c3cad8;margin-top:16px}
+
+@media (min-width:900px){
+.bg video{filter:brightness(.75) saturate(.95)}
+.bg::after{background:linear-gradient(270deg,rgba(7,9,14,.92) 0,rgba(7,9,14,.75) 38%,rgba(7,9,14,.35) 70%,rgba(7,9,14,.55) 100%)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:1fr auto auto 1fr;column-gap:64px;min-height:100vh;padding:0 64px 0 72px;max-width:1240px;margin:0 auto}
+.mark{top:32px;right:64px;font-size:30px}
+.txt{grid-column:1;grid-row:2;padding:96px 0 0}
+h1{font-size:clamp(68px,5.6vw,92px)}
+.bot{grid-column:1;grid-row:3;padding:40px 0 0;max-width:460px}
+.card{grid-column:2;grid-row:1/5;align-self:center;height:80vh;min-height:520px;max-height:760px;margin:0;border-radius:18px}
+.lead{font-size:20px;margin-top:24px}
+}
 </style></head><body><div class="bg" aria-hidden="true"><video src="bg_montage.mp4" autoplay muted loop playsinline></video></div>
 <section class="hero"><div class="mark">עידו סגיב</div>
 <div class="txt"><h1>דוגרי, מפחד ממה ש<span class="c">יחשבו</span> עליך?<span class="g">בקהילה ״לחיות בעוצמה״ עובדים על זה ביחד.</span></h1></div>
